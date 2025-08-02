@@ -1,0 +1,15 @@
+css
+body {
+    background-color: aquamarine;
+}
+h1 {
+    color: black;
+    text-align: center;
+}
+p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+body {
+    background-image: url("https://images.app.goo.gl/v5RBicabPtNyMVew5");
+}
